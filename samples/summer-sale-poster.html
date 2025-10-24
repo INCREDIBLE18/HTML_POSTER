@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Summer Sale Poster</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+        }
+        .poster {
+            width: 720px;
+            height: 720px;
+            position: relative;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            overflow: hidden;
+            color: white;
+        }
+        .main-title {
+            position: absolute;
+            top: 80px;
+            left: 60px;
+            font-size: 56px;
+            font-weight: bold;
+            color: #ffffff;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .subtitle {
+            position: absolute;
+            top: 180px;
+            left: 60px;
+            font-size: 24px;
+            color: #f0f0f0;
+            font-weight: 300;
+        }
+        .discount {
+            position: absolute;
+            top: 240px;
+            left: 60px;
+            font-size: 48px;
+            font-weight: bold;
+            color: #ffd700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .cta-button {
+            position: absolute;
+            bottom: 120px;
+            left: 60px;
+            background: #ff6b6b;
+            color: white;
+            padding: 16px 32px;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        .hero-image {
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 300px;
+            height: 400px;
+            object-fit: cover;
+            border-top-left-radius: 20px;
+        }
+        .decoration {
+            position: absolute;
+            top: 40px;
+            right: 40px;
+            width: 80px;
+            height: 80px;
+            background: #ffd700;
+            border-radius: 50%;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="poster">
+        <div class="decoration"></div>
+        <h1 class="main-title">SUMMER SALE</h1>
+        <p class="subtitle">Everything must go!</p>
+        <div class="discount">UP TO 70% OFF</div>
+        <button class="cta-button">Shop Now</button>
+        <img class="hero-image" src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=400&h=600&fit=crop" alt="Summer Fashion">
+    </div>
+</body>
+</html>

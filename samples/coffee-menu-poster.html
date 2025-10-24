@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop Menu</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Georgia', serif;
+        }
+        .poster {
+            width: 720px;
+            height: 720px;
+            position: relative;
+            background: #f5f5dc;
+            overflow: hidden;
+            color: #3c2415;
+        }
+        .header {
+            position: absolute;
+            top: 40px;
+            left: 0;
+            right: 0;
+            text-align: center;
+            background: #8b4513;
+            color: #f5f5dc;
+            padding: 20px;
+        }
+        .cafe-name {
+            font-size: 36px;
+            font-weight: bold;
+            margin: 0;
+            letter-spacing: 3px;
+        }
+        .tagline {
+            font-size: 14px;
+            margin: 5px 0 0 0;
+            font-style: italic;
+            letter-spacing: 1px;
+        }
+        .menu-section {
+            position: absolute;
+            top: 140px;
+            left: 60px;
+            right: 60px;
+        }
+        .section-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #8b4513;
+            border-bottom: 2px solid #8b4513;
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+        }
+        .menu-item {
+            position: relative;
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+        .item-name {
+            font-weight: bold;
+            color: #3c2415;
+        }
+        .item-price {
+            position: absolute;
+            right: 0;
+            font-weight: bold;
+            color: #8b4513;
+        }
+        .item-description {
+            font-size: 12px;
+            color: #666;
+            font-style: italic;
+            margin-top: 2px;
+        }
+        .specialty {
+            position: absolute;
+            top: 280px;
+            left: 60px;
+            right: 60px;
+        }
+        .pastries {
+            position: absolute;
+            top: 450px;
+            left: 60px;
+            right: 60px;
+        }
+        .footer {
+            position: absolute;
+            bottom: 40px;
+            left: 60px;
+            right: 60px;
+            text-align: center;
+        }
+        .hours {
+            font-size: 14px;
+            color: #8b4513;
+            font-weight: bold;
+        }
+        .contact {
+            font-size: 12px;
+            color: #666;
+            margin-top: 5px;
+        }
+        .coffee-bean {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            width: 40px;
+            height: 40px;
+            background: #8b4513;
+            border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+            transform: rotate(45deg);
+        }
+        .steam {
+            position: absolute;
+            top: 380px;
+            right: 80px;
+            width: 60px;
+            height: 80px;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 80"><path d="M20 70 Q15 60 20 50 Q25 40 20 30" stroke="%23ccc" stroke-width="2" fill="none"/><path d="M30 70 Q25 60 30 50 Q35 40 30 30" stroke="%23ddd" stroke-width="2" fill="none"/><path d="M40 70 Q35 60 40 50 Q45 40 40 30" stroke="%23ccc" stroke-width="2" fill="none"/></svg>');
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="poster">
+        <div class="coffee-bean"></div>
+        <div class="steam"></div>
+        
+        <div class="header">
+            <h1 class="cafe-name">BREW & BEANS</h1>
+            <p class="tagline">Artisan Coffee • Fresh Pastries • Cozy Atmosphere</p>
+        </div>
+        
+        <div class="menu-section">
+            <h2 class="section-title">Signature Coffees</h2>
+            <div class="menu-item">
+                <span class="item-name">House Blend</span>
+                <span class="item-price">$4.50</span>
+                <div class="item-description">Our signature dark roast with notes of chocolate and caramel</div>
+            </div>
+            <div class="menu-item">
+                <span class="item-name">Vanilla Latte</span>
+                <span class="item-price">$5.25</span>
+                <div class="item-description">Espresso with steamed milk and vanilla syrup</div>
+            </div>
+            <div class="menu-item">
+                <span class="item-name">Caramel Macchiato</span>
+                <span class="item-price">$5.75</span>
+                <div class="item-description">Espresso with vanilla, steamed milk, and caramel drizzle</div>
+            </div>
+        </div>
+        
+        <div class="specialty">
+            <h2 class="section-title">Cold Beverages</h2>
+            <div class="menu-item">
+                <span class="item-name">Iced Coffee</span>
+                <span class="item-price">$3.75</span>
+            </div>
+            <div class="menu-item">
+                <span class="item-name">Frappuccino</span>
+                <span class="item-price">$6.00</span>
+            </div>
+        </div>
+        
+        <div class="pastries">
+            <h2 class="section-title">Fresh Pastries</h2>
+            <div class="menu-item">
+                <span class="item-name">Croissant</span>
+                <span class="item-price">$3.50</span>
+            </div>
+            <div class="menu-item">
+                <span class="item-name">Blueberry Muffin</span>
+                <span class="item-price">$4.25</span>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <div class="hours">Open Daily: 6:00 AM - 8:00 PM</div>
+            <div class="contact">📍 123 Main Street • ☎️ (555) 123-4567</div>
+        </div>
+    </div>
+</body>
+</html>
